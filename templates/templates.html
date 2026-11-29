@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cloud Lab OEL</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="card">
+
+            <div class="cloud-icon">☁️</div>
+
+            <h1>Cloud Lab OEL</h1>
+
+            <p class="subtitle">
+                Python Flask Web Application
+            </p>
+
+            <div class="status">
+                <span class="dot"></span>
+                Server Application Running
+            </div>
+
+            <h2>AWS EC2 Deployment</h2>
+
+            <p class="description">
+                Welcome to my Cloud Computing Lab Project.
+                This web application is powered by Python Flask
+                and deployed on Amazon EC2.
+            </p>
+
+            <button id="timeBtn">
+                Get Server Time
+            </button>
+
+            <p id="result" aria-live="polite">
+                Click the button to check server time.
+            </p>
+
+            <footer>
+                Cloud Lab Project | AWS EC2 | Python Flask
+            </footer>
+
+        </div>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+</html>
